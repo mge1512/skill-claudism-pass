@@ -36,9 +36,13 @@ folder in between.
 
 **Claude.ai and the desktop app**
 
-Settings, then the skills section, then add a custom skill and upload the packaged
-`claudism-pass.skill` file from the releases page. Current steps are at
-https://support.claude.com if the menu has moved.
+Download `claudism-pass.skill` from the releases page. Click Plugins in the
+sidebar, then Add, then Upload plugin, and select the file. In an older sidebar
+that shows Customize instead, the path is Customize, Skills, "+", Create skill,
+Upload a skill. Anthropic's article describes the upload for a ZIP archive. A
+`.skill` file is one, so rename it to `.zip` if the dialog does not accept it.
+Code execution must be enabled in the settings. Current steps are at
+https://support.claude.com/en/articles/12512180 if the menu has moved.
 
 **Antigravity CLI (`agy`) and the Antigravity IDE**
 
@@ -76,20 +80,13 @@ git clone https://github.com/mge1512/skill-claudism-pass.git \
     ~/.config/kit/skills/claudism-pass
 ```
 
-Point KIT at it in `~/.kit.yml`:
-
-```yaml
-skill:
-  - ~/.config/kit/skills/claudism-pass
-```
-
-Or per invocation: `kit --skill ~/.config/kit/skills/claudism-pass`. An explicit
-`skill:` list switches off auto-discovery, so list every skill you use, or set
-`skills-dir:` to scan a directory of them instead. KIT also discovers skills on
-its own; its documented cross-client convention for named agents is
-`.agents/agents/`, so a project-level clone into `.agents/skills/claudism-pass`
-should be found too, though the README does not state the skill paths. Check
-with `/skill:claudism-pass` in a session.
+KIT (checked at 0.149.0) finds skills in `~/.config/kit/skills/` and in
+`~/.agents/skills/` without any configuration. Inside a project it reads
+`.agents/skills/` and `.kit/skills/`, after asking whether you trust the
+project. Do not add the skill to a `skill:` list in `~/.kit.yml`: an explicit
+list switches this search off, and KIT then loads the listed skills only.
+`kit skill list` shows what was found, and `/claudism-pass` in a session starts
+the skill by name.
 
 **Mistral**
 
@@ -323,21 +320,22 @@ claudism-pass/
 ## Using it with simple-english
 
 [simple-english](https://github.com/AminBlg/SimpleEnglish) (MIT, by AminBlg,
-checked at 2.1.1) writes plain English in the spirit of ASD-STE100 Simplified
+checked at 3.0.1) writes plain English in the spirit of ASD-STE100 Simplified
 Technical English, the controlled language that aerospace and defense
-manufacturers use for maintenance documentation. Since 2.0.0, Plain is its
-default mode: sentence limits, one word one meaning, approved modals, condition
-before command. Strict mode applies the STE vocabulary and the 53 writing rules
-of STE Issue 9, and runs only when you name STE, ASD-STE100 or compliance. A
-reply register covers chat as well: the answer first, prose only, no headings,
-bullets, bold or tables.
+manufacturers use for maintenance documentation. Plain is its default mode:
+simple tenses, one word one meaning, condition before command, and every fact
+of the source kept. It sets no limit on sentence length. Strict mode applies
+the STE vocabulary and the 53 writing rules of STE Issue 9, and runs only when
+you name STE, ASD-STE100 or compliance. The rules cover chat replies as well. A
+reply gives the answer first, in prose, and uses a list or a table only for
+content that has that form. Bold is banned.
 
 The two do different jobs and compose well. simple-english is constructive and
 tells you how to write a sentence. This skill is subtractive and mechanical: a
 banlist, a scanner, a gate. simple-english lints too, through plugin hooks that
-warn, but it has no CI gate and no ratchet; this skill has no rule catalog.
-Three things here have no counterpart there: first-language interference,
-leaked scaffolding, and the spelling variant switch.
+report to the model. It has no CI gate and no ratchet, and this skill has no
+rule catalog. Three things here have no counterpart there: first-language
+interference, leaked scaffolding, and the spelling variant switch.
 
 Run simple-english first, because it restructures sentences.
 Run the Claudism pass last, because it is the final check and its list is the
@@ -359,27 +357,25 @@ The EU mode here exists for tenders and submissions to EU institutions. Those
 are exactly the procedural documents STE targets, and an EU contracting
 authority's style requirement is such a directive. When both apply, the
 audience wins over the standard. If STE compliance is contractually required,
-say so in the document and let the standard win. Smaller frictions in the same
-direction: simple-english bans "should", "would", "may", "might" and "could",
-contractions, semicolons, and an "-ing" verb after a comma. Correct in a
-maintenance manual, stilted in an abstract.
+say so in the document and let the standard win. There are smaller frictions in
+the same direction. simple-english bans "should", "would", semicolons, the
+present perfect and an "-ing" verb after a comma. Strict mode also bans
+contractions. That is correct in a maintenance manual and stilted in an
+abstract.
 
 **Dashes.** simple-english counts a spaced or double hyphen between two
 statements as an em dash. The Claudism pass therefore rewrites an em dash as a
 comma, a full stop, parentheses or two sentences, and keeps " - " for the rare
 aside, so running it last does not bring dashes back.
 
-**The report.** simple-english's reply rules flag the headings and bullets that
-the Claudism pass report uses. When both are active in one session, the pass
-writes its report as plain lines (`SKILL.md`, step 3).
-
 **If both are installed.** The simple-english plugins for Claude Code and Codex
 load its rules through a SessionStart hook at every session start, resume,
 clear and compaction, so narrowing a description no longer keeps it out of a
-session. Its other hooks lint written Markdown files and replies; all of them
-only warn. State the rule in the request instead: procedural documentation goes
-to simple-english first, everything else starts here. `npx skills add
-AminBlg/SimpleEnglish` installs the skill without the hooks.
+session. In Claude Code, other hooks of the plugin lint written Markdown files
+and replies. They pass their hits to the model and never block. State the rule
+in the request instead: procedural documentation goes to simple-english first,
+everything else starts here. `npx skills add AminBlg/SimpleEnglish` installs
+the skill without the hooks.
 
 ## Tests
 
@@ -388,7 +384,7 @@ bash tests/run.sh              # exit 1 on any difference
 bash tests/run.sh --update     # re-record after an intended change
 ```
 
-Ninety-eight cases in ten classes:
+The suite has 103 cases in ten classes:
 
 - **Pattern validity.** Every expression in every list is compiled. A malformed
   regex matches nothing and reports a file clean. Both forms are checked, since
@@ -482,10 +478,10 @@ observed in the field:
 `references/banlist.md` is the Claudisms banlist from https://claudisms.ai/
 (Markdown at https://claudisms.ai/claudisms.md), kept by Wes Pomeroy in
 https://github.com/wespomeroyny/claudisms and released into the public domain
-under CC0 1.0. The article behind the list is "Your Name Is Still
-on It" (https://wespomeroy.substack.com/p/your-name-is-still-on-it). The local copy
-records the date it was taken; the upstream list grows, so re-fetch it now and
-then. Entries caught in review are added locally.
+under CC0 1.0. The article behind the list is "Your Name Is Still on It"
+(https://wespomeroy.com/writing/writing-with-ai-in-your-own-voice/). The local
+copy records the date it was taken; the upstream list changes, so re-fetch it
+now and then. Entries caught in review are added locally.
 
 Everything else here - the skill, the scanner, the pattern lists, the language
 files - is dedicated to the public domain under the same terms. See `LICENSE`.

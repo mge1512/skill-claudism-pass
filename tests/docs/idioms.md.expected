@@ -1,0 +1,34 @@
+=== tests/docs/idioms.md
+--- banlist hits, rewrite these: 8
+  line 3      bridges the gap                [\bbridg(e|es|ed|ing) the gap\b]
+  line 3      crystal clear                  [\bcrystal[ -]clear\b]
+  line 3      fast-paced world               [\bfast[ -]paced world\b]
+  line 3      half the battle                [\bhalf the battle\b]
+  line 6      without compromising on securi [\bwithout (sacrificing|compromising) (on )?(quality|performance|speed|security|safety|reliability|stability|flexibility|accuracy|control|simplicity|usability)\b]
+  line 6      without sacrificing quality    [\bwithout (sacrificing|compromising) (on )?(quality|performance|speed|security|safety|reliability|stability|flexibility|accuracy|control|simplicity|usability)\b]
+  line 9      belt and braces                [\bbelt[ -](and|&)[ -](suspenders|braces)\b]
+  line 9      belt-and-suspenders            [\bbelt[ -](and|&)[ -](suspenders|braces)\b]
+--- needs judgment, check the carve-outs in SKILL.md: 1
+  line 11     functionality                  [\bfunctionality\b]
+--- leaked scaffolding and chatbot boilerplate
+  clean
+--- hidden characters
+  clean
+--- decorative punctuation
+  clean
+--- structural tics
+  clean
+--- spelling variant
+  US markers: 0   EU/British markers: 0   (variant: auto)
+--- dates, clock, units
+  clean
+--- long sentences (over 25 words)
+  clean
+--- terminology consistency
+  clean
+--- second-language interference
+  clean
+
+total phrase hits: 9
+gate hits (unambiguous, ratchetable): 8
+Now read the draft for the constructions grep cannot see (SKILL.md, step 2).

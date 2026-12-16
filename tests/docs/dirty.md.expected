@@ -11,7 +11,7 @@
   line 9      the right way                  [\bthe right (time|question|way|answer|tool|thing|approach|level|mindset)\b]
   line 12     Let's break it down            [\blet(')?s (break it down|explore|dive|turn|look at)\b]
   line 12     Most people I                  [\bmost people( i)?\b]
-  line 12     compounds                      [\b(compound|compounds|compounding)\b]
+  line 12     compounds                      [\bcompound(s|ing)\b]
   line 12     robust                         [\brobust(ly)?\b]
   line 12     seamless                       [\bseamless(ly)?\b]
   line 12     the tell                       [\bthe tell\b]
@@ -25,13 +25,14 @@
   line 18     nobody handed                  [\b(nobody|no one|no-one) (handed|gave (you|me|us|him|her|them|it|that))\b]
   line 18     nobody has settled             [\b(nobody|no one|no-one) has settled\b]
   line 18     waves that away                [\bwav(e|es|ed|ing) ((it|that|them|the [a-z]+) )?away\b]
---- needs judgment, check the carve-outs in SKILL.md: 6
+--- needs judgment, check the carve-outs in SKILL.md: 7
   line 12     the whole game                 [\bthe (whole|entire) [a-z]+\b]
   line 12     reach for                      [\breach(es|ing)? for\b]
   line 12     surface                        [\bsurface\b]
   line 12     lives                          [\blives\b]
   line 18     settled                        [\b(un)?settled\b]
   line 1      matter                         [\bmatters?\b]
+  line 18     and nobody has                 [\band (nobody|no one|no-one) has\b]
 --- leaked scaffolding and chatbot boilerplate
   clean
 --- hidden characters
@@ -54,6 +55,6 @@
 --- second-language interference
   clean
 
-total phrase hits: 31
+total phrase hits: 32
 gate hits (unambiguous, ratchetable): 27
 Now read the draft for the constructions grep cannot see (SKILL.md, step 2).

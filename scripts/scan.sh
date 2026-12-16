@@ -223,8 +223,9 @@ fi
 
 lexicon="$(cat "$lexicon_file" 2> /dev/null || echo unknown)"
 
-# -ise verbs that are spelled the same in both variants.
-ise_both='advertise|advise|apprise|arise|chastise|circumcise|comprise|compromise|concise|demise|despise|devise|disguise|enterprise|excise|exercise|expertise|franchise|improvise|incise|likewise|merchandise|otherwise|paradise|precise|premise|promise|revise|rise|supervise|surprise|televise|wise'
+# -ise verbs that are spelled the same in both variants, without the final e so
+# that the -ing forms match as well, and words in -wise (bitwise, clockwise).
+ise_both='advertis|advis|appris|aris|chastis|circumcis|compris|compromis|concis|demis|despis|devis|disguis|enterpris|excis|exercis|expertis|franchis|improvis|incis|merchandis|paradis|precis|premis|promis|revis|ris|supervis|surpris|televis|[a-z]*wis'
 
 # ------------------------------------------------------------------- functions
 
@@ -583,7 +584,7 @@ for target in "${files[@]}"; do
 
     ize="$("$GREP" -i -o -w -E "$(port '\b[a-z]{3,}(ize|izes|ized|izing|ization|izations)\b')" "$tmp_prose" 2> /dev/null)"
     ise="$("$GREP" -i -o -w -E "$(port '\b[a-z]{3,}(ise|ises|ised|ising|isation|isations)\b')" "$tmp_prose" 2> /dev/null \
-           | "$GREP" -i -v -E "^(${ise_both})(s|es|ed|ing|d)?$" || true)"
+           | "$GREP" -i -v -E "^(${ise_both})(e|es|ed|ing)$" || true)"
     [ -n "$ize" ] && us_hits="${us_hits}${ize}"$'\n'
     [ -n "$ise" ] && gb_hits="${gb_hits}${ise}"$'\n'
 

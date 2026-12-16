@@ -28,7 +28,24 @@ I'll leave you with one thought.
 
 It turned a question we thought was closed back into an open one.
 
+The failure nobody plans for is the slow one. It is the question that no one
+asks, and the part nobody reads. What nobody tells you is the price.
+
+Everyone does it and nobody says so. Everybody wants the feature, but no one
+tests it.
+
+Nobody has revisited the limit. No one has looked at the log. Nobody is doing
+this. Nobody does this.
+
+It is the one thing nobody has figured out.
+
 These have literal uses, so they are reported for a judgment call:
+
+The parser is the substrate for the tools. The scanner gets pointed at the
+draft. Point it at the test server. The guide is aimed at administrators. Aim
+it at the next release. They are pointing at the log.
+
+The patch is two weeks old and nobody has objected.
 
 The discussion moves onto pricing. Both costs are pointing in the same way.
 

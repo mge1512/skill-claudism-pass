@@ -19,8 +19,8 @@ Included work
 references/banlist.md derives from the Claudisms banlist at https://claudisms.ai/,
 kept by Wes Pomeroy (https://github.com/wespomeroyny/claudisms) and released into
 the public domain under CC0 1.0. The article behind the list is "Your Name Is
-Still on It" (https://wespomeroy.substack.com/p/your-name-is-still-on-it). Local
-additions to the file are covered by this dedication.
+Still on It" (https://wespomeroy.com/writing/writing-with-ai-in-your-own-voice/).
+Local additions to the file are covered by this dedication.
 
 About twenty entries in references/patterns.txt, and the terminology rotation
 sets in references/rotations.txt, are adapted from the simple-english skill
@@ -29,6 +29,11 @@ Individual word substitutions are facts about usage rather than creative
 expression, so the adaptation is credited here rather than treated as a license
 carry-over. Anyone who prefers the stricter reading should treat those entries as
 MIT and keep this notice with them.
+
+The "without sacrificing" pattern in references/patterns.txt follows a finding of
+the avoid-ai-writing skill (https://github.com/conorbronsdon/avoid-ai-writing,
+Conor Bronsdon), which is MIT licensed. The finding is credited here; the
+expression and the entry in references/banlist.md were written for this work.
 
 CC0 waives the requirement to give credit. The attribution above is offered
 anyway, and anyone reusing this work is asked, not required, to do the same.

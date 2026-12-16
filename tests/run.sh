@@ -176,6 +176,11 @@ case "$out" in *"convert to EU"*) ok ;; *) bad "--eu lists the words to convert"
 out="$(SCAN_FORCE_POSIX=0 bash "$scan" --us "${work}/gb.md" 2>&1)"
 case "$out" in *"convert to US"*) ok ;; *) bad "--us lists the words to convert" ;; esac
 
+# "surprising" and "revising" have no -ize form, and neither has "bitwise".
+printf 'A surprising bitwise check needs revising without compromising it.\n' > "${work}/ise.md"
+out="$(SCAN_FORCE_POSIX=0 bash "$scan" --us "${work}/ise.md" 2>&1)"
+case "$out" in *"convert to US"*) bad "shared -ise words are not British markers" ;; *) ok ;; esac
+
 { echo '<!-- variant: eu -->'; cat "${work}/us.md"; } > "${work}/marked.md"
 out="$(SCAN_FORCE_POSIX=0 bash "$scan" "${work}/marked.md" 2>&1)"
 case "$out" in *"file marker"*eu*) ok ;; *) bad "a variant marker near the top is honoured" ;; esac

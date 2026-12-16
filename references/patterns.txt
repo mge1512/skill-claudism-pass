@@ -38,16 +38,13 @@
 \bthe entire point\b
 \bthe only thing that (matters|mattered|changed|happened)\b
 \b(hits|hit|lands|land|strikes|strike) (the )?hardest\b
-\bbest operators\b
-\btop practitioners\b
 
 # --- borrowed-domain metaphors
 \b(different |the )?physics of\b
 \brules of physics\b
 \bthe engine (of|behind|is)\b
 \bload[ -]?bearing\b
-\bturns on\b
-\b(compound|compounds|compounding)\b
+\bcompound(s|ing)\b
 \brid(es|ing) (along|on)\b
 \bdoing the (work|heavy lifting)\b
 \bheavy lifting\b
@@ -55,7 +52,6 @@
 \bthe tell\b
 \bthroughline\b
 \bparadigm shift\b
-\bseat\b
 
 # --- placement and agency metaphors
 \bthe shape of\b
@@ -73,14 +69,11 @@
 \bnames (the|what|a) (move|question|thing|problem|stake)
 \bnaming (that|it|the)\b
 \bsurfac(e|es|ed|ing) (the|a|an|its|our|their|insights|patterns|issues|risks)\b
-\bunpack(s|ing|ed)?\b
 \bleverag(e|es|ed|ing)\b
 \blean (into|out)\b
 \bdouble-click on\b
 \bbumped into\b
 \bquietly\b
-\bmature (setup|version|state|approach)\b
-\bessays?\b
 
 # --- announcing instead of delivering
 \bthe point is\b
@@ -125,9 +118,6 @@
 # --- corporate and hype vocabulary
 \bat the end of the day\b
 \blessons learned\b
-\bfirst wave of a multi-year\b
-\bdispatches from\b
-\bfield notes\b
 \bfoster(s|ing|ed)?\b
 \bshed(s|ding)? light on\b
 \bpav(e|es|ed|ing) the way\b
@@ -221,6 +211,17 @@
 \bnot settled yet\b
 \bback into an open (one|question)\b
 
+# --- upstream sync 2026-12-15: claudisms.ai entries added since 2026-10-20.
+# "earns its keep" is matched above; the aliases with literal uses are in
+# patterns-loose.txt. No hit in the 2021 corpus, 5.1 million words of human
+# documentation: Linux 5.15, systemd 249, Git 2.34, Ansible 2.12, Podman 3.4,
+# btrfs-progs 5.15 and Rust 1.56.
+\b(failure|thing|question|part) (that )?(nobody|no one|no-one)\b
+\bwhat (nobody|no one|no-one) tells you\b
+\b(everyone|everybody) [a-z]+( [a-z]+){0,3},? (and|but) (nobody|no one|no-one)\b
+\b(nobody|no one|no-one) has (revisited|figured|looked)\b
+\b(nobody|no one|no-one) (is doing|does this)\b
+
 # --- preemptive defence: answering an objection nobody raised
 \b(that|this) is n(o|')t an? [a-z]+ (claim|criticism|complaint|attack|dig|swipe|judgment)\b
 \bnot that anyone asked\b
@@ -303,8 +304,25 @@
 \barguably the most\b
 \bnot only about\b
 
+# --- stock phrases of Gemini 4 Argon, at 10 to 70 times the human rate
+# (Graphite, "AI Tells: Gemini 4 Argon", 2026-10-21). "heavy lifting" is on the
+# same list and is matched above. No hit in the 2021 corpus.
+\bfast[ -]paced world\b
+\bhalf the battle\b
+\bbridg(e|es|ed|ing) the gap\b
+\bcrystal[ -]clear\b
+
+# --- a benefit without a price, reported by the avoid-ai-writing skill (MIT,
+# see LICENSE). No hit in the 2021 corpus; "without sacrificing bus-specific
+# functionality" names its object and is not matched.
+\bwithout (sacrificing|compromising) (on )?(quality|performance|speed|security|safety|reliability|stability|flexibility|accuracy|control|simplicity|usability)\b
+
+# --- an idiom that Claude users report as overused (Hacker News, item 48905248,
+# 2026-07). No hit in the 2021 corpus.
+\bbelt[ -](and|&)[ -](suspenders|braces)\b
+
 # --- claudisms.ai pull requests #1 and #2 (Jim Bennett, 2026-09-28, not merged
-# at 852854b): phrases from 153 hand-labeled posts written with Claude Opus 5.
+# at f21d81c): phrases from 153 hand-labeled posts written with Claude Opus 5.
 # The banlist wording will follow upstream once the entries are merged.
 \bbites (everyone|everybody)\b
 \bthe uncomfortable part\b

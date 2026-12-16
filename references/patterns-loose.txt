@@ -6,9 +6,6 @@
 \bthe (whole|entire) [a-z]+\b
 \bthe only [a-z]+ that\b
 \bthe one that [a-z]+\b
-\breal [a-z]+\b
-\ba real\b
-\bthe real\b
 \breach(es|ing)? for\b
 \blandscape\b
 \brealms?\b
@@ -18,11 +15,9 @@
 \bphysics\b
 \bquieter\b
 \blouder\b
-\bcome along\b
 \bhold(s|ing)?\b
 \bcarr(y|ies|ying)\b
 \blives\b
-\bmature\b
 \b(un)?settled\b
 \bwreck(ed|s)?\b
 \bshatter(ed|s)?\b
@@ -89,6 +84,23 @@
 \bleaving you with\b
 \bhonestly [a-z]
 \ban honest (snapshot|breakdown|assessment|take|look|summary)\b
+
+# --- moved from patterns.txt (review, 2026-12). The literal use dominates in
+# technical text: "unpack the archive", "the option turns on logging", "a
+# compound key". They occur 95, 23 and 57 times in the 2021 corpus that
+# patterns.txt describes. "compounds" and "compounding" stay strict.
+\bunpack(s|ing|ed)?\b
+\bturns on\b
+\bcompound\b
+
+# --- upstream sync 2026-12-15: published aliases that also have literal uses
+# ("the substrate of the chip", "the directory pointed at by the link", "a guide
+# aimed at administrators", "the patch is two weeks old and nobody has objected").
+\bsubstrate\b
+\bpoint(ed|ing) at\b
+\bpoints? (it|them|this|that) at\b
+\b(aimed at|aim(s|ing)? (it|them|this|that) at)\b
+\band (nobody|no one|no-one) has\b
 
 # --- Wikipedia, "Signs of AI writing", page of 2026-10: forms with literal or
 # ordinary human uses ("the focal point of the camera", "marks the end of the

@@ -2,7 +2,7 @@
 name: claudism-pass
 description: 'Remove AI-writing tells ("Claudisms") from ENGLISH text and write in a register that suits fluent non-native readers. Use whenever an English deliverable is drafted, rewritten or reviewed: article, blog or LinkedIn post, mail, README, documentation, abstract, talk proposal, slide text, customer-facing copy. Apply before delivering longer English text, even unasked. Also on request: "Claudism pass", "AI tells". NOT for German, code, diffs, config, logs or short chat replies.'
 metadata:
-  version: "2026-11-09-02"
+  version: "2026-12-15-01"
 ---
 
 # Claudism pass
@@ -132,6 +132,7 @@ A text search matches literal strings. The same move with a different noun or ve
 - Discovery-arc framing: "I didn't set out to ..., but", "what I didn't expect to find".
 - Invented observations: "most people I've talked to", "everyone I've worked with". If the conversation or the source material does not contain it, it did not happen and cannot go in.
 - Invented reactions: "it stuck with me", "the thing that got me". Name the actual reaction or leave it out.
+- Unchecked absolutes about people: "the failure nobody plans for", "everyone does it and nobody says so". State the finding, or say who did what.
 - "Bold term: explanation sentence" bullet lists, `---` as a section divider, and a neat bullet summary or closing recap at the end that repeats the text instead of giving a next step.
 - Four or more short declarative sentences in a row. Vary the length.
 - A statement without a verb, written as a sentence: "Twelve files in /etc, all defaults." Give it a subject and a finite verb: "Twelve files in /etc still have their default content." Headings, table cells, captions and list items are exempt.
@@ -146,7 +147,7 @@ A text search matches literal strings. The same move with a different noun or ve
 - The symmetric closer: a last line with a balanced, philosophical cadence that nobody uses in speech.
 - A sentence that could have come from anyone. Rewrite it with the specific fact, or cut it.
 - Every number, quote and reference in the draft has a source that someone checked.
-- A benefit claim without a measurement ("saves hours every week"). Give the figure and its source, or drop the claim.
+- A benefit claim without a measurement or a price ("saves hours every week", "faster without sacrificing quality"). Give the figure and its source, or drop the claim.
 - The same opening for several sentences in a row.
 - A document that reports its own edit: "now supports", "has been updated to", "the new section below". A README or a manual is read long after the change, so describe the current state and put the history in the changelog.
 - A term that neither the source material nor the field uses, coined for this draft: "update corridor", "verification spine". Use the established term, or define the new one at first use and keep it.
@@ -169,8 +170,6 @@ Append a short report under the delivered text. The report is editor metadata, s
 
 One line per hit. If unsure whether something counts, flag it rather than guessing or silently rewriting. If the draft came back clean, say so in one line.
 
-When the simple-english skill is active in the same session, its reply rules flag headings and bullets in chat. Then write the report as plain lines: first "Claudism pass (variant: US, default)", then one change per line, without a heading or bullets.
-
 ## Carve-outs
 
 Several banned words are terms of art in IT. Leave them alone in their technical sense and note the keep in the report if it might look like a miss:
@@ -184,9 +183,11 @@ Several banned words are terms of art in IT. Leave them alone in their technical
 | "landscape" (figurative) | an established industry term such as SAP system landscape |
 | "physics" (metaphor) | actual physics |
 | "shape" (metaphor) | array shape, reshape |
-| "real" (adjective) | real mode, real user ID, real time as a technical property |
 | "load-bearing" (metaphor) | an actual wall |
-| "points" (directional metaphor) | a pointer, symlink, DNS record or reference that points to a target |
+| "unpack" (reflective verb) | unpacking an archive, a package or an image layer |
+| "turns on" (pivot verb) | an option, a setting or a signal that turns on a feature |
+| "substrate" (metaphor) | the substrate of a chip or a circuit board |
+| "points", "pointed at" (directional metaphor) | a pointer, symlink, DNS record or reference that points to a target |
 | "moves" (abstract motion) | a literal move: a file, a service, data to another host |
 | "holds" (container metaphor) | a lock or a reference that is held |
 | "carries" (container metaphor) | a protocol field that carries a value |

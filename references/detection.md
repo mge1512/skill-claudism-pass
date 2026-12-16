@@ -80,10 +80,14 @@ emoji; the white heavy check mark ran at 11 times, the brain and the small
 blue diamond at 10 times the human rate (Washington Post). Gemini 3.1 Pro
 over-uses intensifiers: "ultimately this" 78, "absolutely essential" 32,
 "profound" 25, "immense" 22, "remarkably" 19 and "incredibly" 18 times the
-human rate (Graphite; one study). `a multi-pronged approach` and
-`However, it is crucial to acknowledge` lean Gemini according to the Lolly
-notes; none of the published sources checked in October 2026 confirms them.
-Full-width CJK punctuation glued into Latin prose is tokenizer residue.
+human rate. Gemini 4 Argon over-uses stock phrases and connectors: "bridges the
+gap" 70, "fast-paced world" 51, "half the battle" 37, "furthermore" 24, "heavy
+lifting" 15, "conversely" 14, "drastically" 12, "crystal clear" and "gold
+standard" 10 times the human rate (Graphite; one study per version).
+`a multi-pronged approach` and `However, it is crucial to acknowledge` lean
+Gemini according to the Lolly notes; none of the published sources checked in
+October 2026 confirms them. Full-width CJK punctuation glued into Latin prose
+is tokenizer residue.
 
 Formatting separates model families, but less well than vocabulary: in a
 five-way test, Markdown elements alone reached 73.1% accuracy, word-shuffled
@@ -94,11 +98,11 @@ The em dash no longer separates current models from people. GPT-4o put one in
 more than half of its responses by summer 2025 (Washington Post). In 2026,
 Claude Opus 5 used it at about the human rate, Opus 5.5 at 0.015 per 1000
 words, GPT-6 Astra at about one eighth of the human rate and Gemini 3.1 Pro
-almost never (Graphite). Wikipedia's page dates the sign from 2022 to
-September 2026, reports newer models that avoid the dash altogether, and
-cites a July 2026 study in which Claude was the only current model to use
-more em dashes than professional writers. A text without em dashes says
-nothing about its author.
+almost never; Gemini 4 Argon uses it again, at 38% below the human rate
+(Graphite). Wikipedia's page dates the sign from 2022 to September 2026,
+reports newer models that avoid the dash altogether, and cites a July 2026
+study in which Claude was the only current model to use more em dashes than
+professional writers. A text without em dashes says nothing about its author.
 
 Word leans decay once they are publicized. "delves" ran at about 40 times its
 expected rate in PubMed abstracts in 2024 and at 8 times by mid-2025 (Kobak et
@@ -111,18 +115,30 @@ human rate, and agentless passives at half of it (Reinhart et al.). Claude was
 not tested. Noun-heavy style is also a German and French first-language habit
 (`references/l1/`), so it is not evidence on its own.
 
+A preprint of October 2026 compared nine models, Claude models among them, with
+human text. All nine use more inanimate subjects with animate verbs and more
+rare word sequences than people do (Clark et al.). The agency metaphors and the
+"mental states for things" entry in `banlist.md` are cases of the first. The
+authors infer the reading difficulty from earlier studies; they did not test
+readers.
+
 Treat all of this as a lean and never as proof.
 
 ## Vendor watermarks
 
 Anthropic has signed the Code of Practice for Article 50(2) of the EU AI Act.
-Claude models launched in the EU from 2026-08-02 mark their text output, and
-earlier models follow within the law's transition period. According to
-Anthropic, the mark is part of the text, travels with copy and paste and may
-survive some editing. How it is made, and how third parties will detect it,
-has not been published (https://support.claude.com/en/articles/16266773,
-checked 2026-10-20). The mark is a separate grade of evidence, and this scanner
-does not look for it.
+Claude models launched in the EU from 2026-08-02 mark their text output.
+According to Anthropic, earlier models have the mark as well, and it applies
+worldwide. It is part of the text, travels with copy and paste and may survive
+some editing. A technical description has not been published. Detection is in
+private preview for regulators, media, fact-checkers, researchers, educational
+organizations and similar groups, and wider access to the API is planned
+(https://support.claude.com/en/articles/16266773, checked 2026-12-15).
+
+The mark is a separate grade of evidence, and this scanner does not look for
+it. It does not identify the author: a draft that Claude only proofread or
+translated can have it. A missing mark proves nothing either, since short
+passages, heavy editing and some sampling settings leave none.
 
 ## Sources to track
 
@@ -133,9 +149,12 @@ does not look for it.
   GPT-4o Mini and Llama 3. No Claude model was tested.
 - Sun et al., "Idiosyncrasies in Large Language Models", ICML 2025: words and
   formatting by model family, Claude 3.5 Sonnet included.
-- Graphite, "AI Tells" (2026-09-16) and "AI Tells: Opus 5.5 Update"
-  (2026-10-01): tells per model against 10,000 human articles from before
-  ChatGPT. A vendor study, not peer-reviewed.
+- Graphite, "AI Tells" (2026-09-16), "AI Tells: Opus 5.5 Update" (2026-10-01)
+  and "AI Tells: Gemini 4 Argon" (2026-10-21): tells per model against 10,000
+  human articles from before ChatGPT. A vendor study, not peer-reviewed.
+- Clark, Martin and Mahowald, "Why is AI-generated language so hard to
+  understand?" (arXiv 2610.29162, 2026-10-22, preprint): constructions that are
+  hard to process, in nine models of 2026 against human text.
 - Pangram's posts on new model versions: comparisons between versions, without
   a human baseline.
 - Kobak et al., Science Advances 2025, with the data to recompute the excess
