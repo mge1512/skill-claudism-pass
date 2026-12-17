@@ -1,0 +1,32 @@
+=== tests/docs/interference.md
+--- banlist hits, rewrite these: 0
+--- needs judgment, check the carve-outs in SKILL.md: 0
+--- leaked scaffolding and chatbot boilerplate
+  clean
+--- hidden characters
+  clean
+--- decorative punctuation
+  clean
+--- structural tics
+  clean
+--- spelling variant
+  US markers: 0   EU/British markers: 0   (variant: auto)
+--- dates, clock, units
+  clean
+--- long sentences (over 25 words)
+  clean
+--- terminology consistency
+  clean
+--- second-language interference
+  wrong in any register: 7
+  line 3      informations                   [\b(informations|softwares|hardwares|feedbacks|advices|researches|staffs|equipments|knowledges|trainings)\b]
+  line 3      since three years              [\bsince (two|three|four|five|six|seven|eight|nine|ten) (year|month|week|day)s\b]
+  line 5      takes long to                  [\b(takes|took) long (to|if|when|because|since|for|on|in|with|and|but|or|time)\b]
+  line 5      takes long.                    [\b(takes|took) long([.,;:)!?]|$)]
+  line 7      took long because              [\b(takes|took) long (to|if|when|because|since|for|on|in|with|and|but|or|time)\b]
+  line 9      another address than           [\banother (way|manner|form|format|language|name|address|value|version|file|directory|path|host|user|machine|system|server|port|type|kind|place|location|order|device|tool|method|approach|reason|purpose|one) than\b]
+  line 9      another way than               [\banother (way|manner|form|format|language|name|address|value|version|file|directory|path|host|user|machine|system|server|port|type|kind|place|location|order|device|tool|method|approach|reason|purpose|one) than\b]
+
+total phrase hits: 0
+gate hits (unambiguous, ratchetable): 7
+Now read the draft for the constructions grep cannot see (SKILL.md, step 2).

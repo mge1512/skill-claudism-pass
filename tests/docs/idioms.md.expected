@@ -8,8 +8,11 @@
   line 6      without sacrificing quality    [\bwithout (sacrificing|compromising) (on )?(quality|performance|speed|security|safety|reliability|stability|flexibility|accuracy|control|simplicity|usability)\b]
   line 9      belt and braces                [\bbelt[ -](and|&)[ -](suspenders|braces)\b]
   line 9      belt-and-suspenders            [\bbelt[ -](and|&)[ -](suspenders|braces)\b]
---- needs judgment, check the carve-outs in SKILL.md: 1
+--- needs judgment, check the carve-outs in SKILL.md: 4
   line 11     functionality                  [\bfunctionality\b]
+  line 14     three key challenges           [\b(two|three|four|five|six|seven|eight|nine|ten) (key|main|core|big|major|critical|fundamental|primary|central|essential|crucial) (challenges|takeaways|pillars|lessons|themes|reasons|factors|principles|priorities|risks|questions|points|insights|findings|areas|steps|benefits|aspects|elements|dimensions)\b]
+  line 18     Unlike traditional tools       [\b(unlike|than|compared (to|with)) (traditional|conventional|legacy|typical) [a-z]+\b]
+  line 18     than conventional images       [\b(unlike|than|compared (to|with)) (traditional|conventional|legacy|typical) [a-z]+\b]
 --- leaked scaffolding and chatbot boilerplate
   clean
 --- hidden characters
@@ -29,6 +32,6 @@
 --- second-language interference
   clean
 
-total phrase hits: 9
+total phrase hits: 12
 gate hits (unambiguous, ratchetable): 8
 Now read the draft for the constructions grep cannot see (SKILL.md, step 2).

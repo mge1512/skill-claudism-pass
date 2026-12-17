@@ -89,21 +89,25 @@
 \bwhen it comes to\b
 \bat its core\b
 \bthis is where .{1,30} comes in\b
-\blet(')?s (break it down|explore|dive|turn|look at)\b
-\bcannot be overstated\b
+\blet('?s| us) (break it down|explore|dive|turn|look at)\b
+\bcan(not|'?t) be overstated\b
 \breflecting a broader trend\b
 \bmarking a significant shift\b
 \bgreat question\b
 \bi love that you asked\b
 
 # --- negative parallelism and staccato negation
+# Both spellings, "is not just" and "isn't just", since 2026-12-16, and the form
+# with a full verb: "it does not just scan, it rewrites". Counts in detection.md.
 \bnot (just|merely|simply) .{1,40}(it(')?s|it is|they('re| are)|but)\b
+n't (just|merely|simply) .{1,40}(it(')?s|it is|they('re| are)|but)\b
+\b(is|are|was|were|do|does|did)(n't| not) (just|merely|simply) [^.]{1,60}(,|;|:|\.| -| --) (it|they|we|you|he|she|this|that) [a-z']+\b
 \bnot only .{1,40} but\b
 \b(is|are) ?n(o|')t about .{1,40} (it(')?s|it is|they('re| are)) about\b
 \bno .{1,20}\. no .{1,20}\. just\b
 
 # --- false intimacy and invented observation
-\bi can(')?t stop thinking about\b
+\bi can(not|'?t) stop thinking about\b
 \bmost people( i)?\b
 \beveryone i(')?(ve| have) worked with\b
 \bthe people i('ve| have) watched\b
@@ -149,7 +153,7 @@
 # --- imported from a deterministic docs gate (colleague of the author, 2026-08)
 \bearn(s|ed|ing)? (its|their) (keep|place|spot|counter space)\b
 \b(bar is (high|low|higher|lower)|rais(e|es|ed|ing) the bar)\b
-\bphysically cannot\b
+\bphysically can(not|'t)\b
 \bdeep[ -]dive\b
 \bit deserves\b
 \bwhere [a-z']+ (sits|fits)\b
@@ -175,10 +179,10 @@
 \b(serves|stands) as\b
 , (further |thereby |thus )?(highlighting|emphasizing|emphasising|underscoring|reflecting|symbolizing|symbolising|showcasing|demonstrating|fostering|cultivating|encompassing|enhancing|bolstering|paving|contributing to)\b
 \b(foundationally|fundamentally) [a-z]+\b
-\bhere'?s the kicker\b
+\bhere('?s| is) the kicker\b
 \bwant me to .{3,80}\?
 \bmulti-pronged approach\b
-\bit is crucial to acknowledge\b
+\bit('s| is) crucial to acknowledge\b
 \bcamaraderie\b
 \bpalpable\b
 
@@ -206,7 +210,7 @@
 \bwhere i keep landing\b
 \bwhat (actually )?(moved|moves|shifted)( here)? (is|was)\b
 \bwhat changed is the\b
-\b(nobody|no one|no-one) has settled\b
+\b(nobody|no one|no-one)('s| has) settled\b
 \b(is|are|was|were) ?n(o|')t settled\b
 \bnot settled yet\b
 \bback into an open (one|question)\b
@@ -219,11 +223,11 @@
 \b(failure|thing|question|part) (that )?(nobody|no one|no-one)\b
 \bwhat (nobody|no one|no-one) tells you\b
 \b(everyone|everybody) [a-z]+( [a-z]+){0,3},? (and|but) (nobody|no one|no-one)\b
-\b(nobody|no one|no-one) has (revisited|figured|looked)\b
-\b(nobody|no one|no-one) (is doing|does this)\b
+\b(nobody|no one|no-one)('s| has) (revisited|figured|looked)\b
+\b(nobody|no one|no-one)('s doing| is doing| does this)\b
 
 # --- preemptive defence: answering an objection nobody raised
-\b(that|this) is n(o|')t an? [a-z]+ (claim|criticism|complaint|attack|dig|swipe|judgment)\b
+\b(that|this)('s not| is ?n(o|')t) an? [a-z]+ (claim|criticism|complaint|attack|dig|swipe|judgment)\b
 \bnot that anyone asked\b
 \brather than pretending otherwise\b
 \blest anyone\b
@@ -296,13 +300,15 @@
 \bmatters (because|more than|most|enormously)\b
 \bwhy [a-z' ]{1,40} matters\b
 \b(is|are|was|were) more than (a|an|just) [a-z-]+[,;] (it|they)\b
+'(s|re) more than (a|an|just) [a-z-]+[,;] (it|they)\b
 \blooking ahead\b
 \bwhat comes next\b
 \benormously\b
 \ban enormous amount\b
 \bthe single most\b
 \barguably the most\b
-\bnot only about\b
+\bnot (only|just|merely|simply) about\b
+n't (only|just|merely|simply) about\b
 
 # --- stock phrases of Gemini 4 Argon, at 10 to 70 times the human rate
 # (Graphite, "AI Tells: Gemini 4 Argon", 2026-10-21). "heavy lifting" is on the

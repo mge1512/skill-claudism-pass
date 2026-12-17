@@ -21,7 +21,13 @@
 \bthe both\b
 \bin (the )?university\b
 \bdifferent than\b
+# "another" means one more and takes no "than". The list of nouns keeps "one
+# another rather than" out.
+\banother (way|manner|form|format|language|name|address|value|version|file|directory|path|host|user|machine|system|server|port|type|kind|place|location|order|device|tool|method|approach|reason|purpose|one) than\b
 \bpeoples\b
 \bmake a (photo|picture)\b
 \btill (monday|tuesday|wednesday|thursday|friday|saturday|sunday|the end)\b
+# "it takes long". The words after it keep "takes long options" and "long enough" out.
+\b(takes|took) long (to|if|when|because|since|for|on|in|with|and|but|or|time)\b
+\b(takes|took) long([.,;:)!?]|$)
 \b(work|works|live|lives|use|uses|run|runs|manage|manages|support|supports)\b[a-z ]{0,15}since (19|20)[0-9]{2}\b

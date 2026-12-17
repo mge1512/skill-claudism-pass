@@ -1,0 +1,70 @@
+=== tests/docs/contractions.md
+--- banlist hits, rewrite these: 30
+  line 3      is not just a tool, it is      [\b(is|are|was|were|do|does|did)(n't| not) (just|merely|simply) [^.]{1,60}(,|;|:|\.| -| --) (it|they|we|you|he|she|this|that) [a-z']+\b]
+  line 3      not just a tool, it is         [\bnot (just|merely|simply) .{1,40}(it(')?s|it is|they('re| are)|but)\b]
+  line 5      n't just a tool, it's          [n't (just|merely|simply) .{1,40}(it(')?s|it is|they('re| are)|but)\b]
+  line 7      does not just scan the file, i [\b(is|are|was|were|do|does|did)(n't| not) (just|merely|simply) [^.]{1,60}(,|;|:|\.| -| --) (it|they|we|you|he|she|this|that) [a-z']+\b]
+  line 9      doesn't just scan the file, it [\b(is|are|was|were|do|does|did)(n't| not) (just|merely|simply) [^.]{1,60}(,|;|:|\.| -| --) (it|they|we|you|he|she|this|that) [a-z']+\b]
+  line 11     did not simply fix the bug. It [\b(is|are|was|were|do|does|did)(n't| not) (just|merely|simply) [^.]{1,60}(,|;|:|\.| -| --) (it|they|we|you|he|she|this|that) [a-z']+\b]
+  line 13     didn't simply fix the bug. It  [\b(is|are|was|were|do|does|did)(n't| not) (just|merely|simply) [^.]{1,60}(,|;|:|\.| -| --) (it|they|we|you|he|she|this|that) [a-z']+\b]
+  line 15     not just about                 [\bnot (only|just|merely|simply) about\b]
+  line 17     n't only about                 [n't (only|just|merely|simply) about\b]
+  line 19     That is not a turf claim       [\b(that|this)('s not| is ?n(o|')t) an? [a-z]+ (claim|criticism|complaint|attack|dig|swipe|judgment)\b]
+  line 21     That's not a turf claim        [\b(that|this)('s not| is ?n(o|')t) an? [a-z]+ (claim|criticism|complaint|attack|dig|swipe|judgment)\b]
+  line 23     That isn't a turf claim        [\b(that|this)('s not| is ?n(o|')t) an? [a-z]+ (claim|criticism|complaint|attack|dig|swipe|judgment)\b]
+  line 25     is more than a tool, it        [\b(is|are|was|were) more than (a|an|just) [a-z-]+[,;] (it|they)\b]
+  line 27     's more than a tool, it        ['(s|re) more than (a|an|just) [a-z-]+[,;] (it|they)\b]
+  line 29     cannot be overstated           [\bcan(not|'?t) be overstated\b]
+  line 31     can't be overstated            [\bcan(not|'?t) be overstated\b]
+  line 33     I cannot stop thinking about   [\bi can(not|'?t) stop thinking about\b]
+  line 35     I can't stop thinking about    [\bi can(not|'?t) stop thinking about\b]
+  line 37     physically cannot              [\bphysically can(not|'t)\b]
+  line 39     physically can't               [\bphysically can(not|'t)\b]
+  line 41     Let us break it down           [\blet('?s| us) (break it down|explore|dive|turn|look at)\b]
+  line 43     Let's break it down            [\blet('?s| us) (break it down|explore|dive|turn|look at)\b]
+  line 45     Here is the kicker             [\bhere('?s| is) the kicker\b]
+  line 47     Here's the kicker              [\bhere('?s| is) the kicker\b]
+  line 49     It is crucial to acknowledge   [\bit('s| is) crucial to acknowledge\b]
+  line 51     It's crucial to acknowledge    [\bit('s| is) crucial to acknowledge\b]
+  line 53     Nobody has revisited           [\b(nobody|no one|no-one)('s| has) (revisited|figured|looked)\b]
+  line 55     Nobody's revisited             [\b(nobody|no one|no-one)('s| has) (revisited|figured|looked)\b]
+  line 57     Nobody is doing                [\b(nobody|no one|no-one)('s doing| is doing| does this)\b]
+  line 59     Nobody's doing                 [\b(nobody|no one|no-one)('s doing| is doing| does this)\b]
+--- needs judgment, check the carve-outs in SKILL.md: 13
+  line 61     is the problem here.           [\bis (not )?(the|a|an) [a-z'-]+( [a-z'-]+){0,2} here[.,!?:;]]
+  line 63     's the problem here.           [('s|\bisn't) (not )?(the|a|an) [a-z'-]+( [a-z'-]+){0,2} here[.,!?:;]]
+  line 65     isn't the problem here.        [('s|\bisn't) (not )?(the|a|an) [a-z'-]+( [a-z'-]+){0,2} here[.,!?:;]]
+  line 79     Let me know if you would like  [\blet me know if you('d like| would like| have any| need| want)\b]
+  line 81     Let me know if you'd like      [\blet me know if you('d like| would like| have any| need| want)\b]
+  line 67     , because a warning is not an  [, because [a-z ]{1,30}( is|'s| isn't) (not )?(a|an|the) [a-z]+\b]
+  line 69     , because a warning isn't an e [, because [a-z ]{1,30}( is|'s| isn't) (not )?(a|an|the) [a-z]+\b]
+  line 71     does not by itself establish   [\b(does|do|did)( not|n't) (by itself|on its own|alone) (establish|prove|confirm|demonstrate|show)\b]
+  line 73     doesn't by itself establish    [\b(does|do|did)( not|n't) (by itself|on its own|alone) (establish|prove|confirm|demonstrate|show)\b]
+  line 75     What is actually happening     [\bwhat('s| is| are| it| this| that| the [a-z]+)? actually (happen(s|ed|ing)?|does|did|shows?|showed|means|works)\b]
+  line 77     What's actually happening      [\bwhat('s| is| are| it| this| that| the [a-z]+)? actually (happen(s|ed|ing)?|does|did|shows?|showed|means|works)\b]
+  line 49     crucial                        [\bcrucial(ly)?\b]
+  line 51     crucial                        [\bcrucial(ly)?\b]
+--- leaked scaffolding and chatbot boilerplate
+  clean
+--- hidden characters
+  clean
+--- decorative punctuation
+  clean
+--- structural tics
+  clean
+--- spelling variant
+  US markers: 0   EU/British markers: 0   (variant: auto)
+--- dates, clock, units
+  clean
+--- long sentences (over 25 words)
+  clean
+--- terminology consistency
+  error problem - pick one and use it throughout
+--- second-language interference
+  false friends, check against the L1 file: 2
+  line 75     actually                       [\bactual(ly)?\b]
+  line 77     actually                       [\bactual(ly)?\b]
+
+total phrase hits: 43
+gate hits (unambiguous, ratchetable): 30
+Now read the draft for the constructions grep cannot see (SKILL.md, step 2).

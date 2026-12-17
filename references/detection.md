@@ -122,6 +122,27 @@ rare word sequences than people do (Clark et al.). The agency metaphors and the
 authors infer the reading difficulty from earlier studies; they did not test
 readers.
 
+Counts made for this list on 2026-12-16 compare the outputs published with
+slop-score (7.5 million words of essays and stories from 22 models of 2025) with
+5.1 million words of human technical documentation from 2021, the projects named
+in `patterns.txt`. Hits per million words:
+
+| Pattern | Models | People |
+| --- | --- | --- |
+| "it doesn't just scan, it rewrites" (full verb) | 327 | 0.4 |
+| "it isn't just a scanner, it's a gate" (contracted) | 54 | 0 |
+| "Furthermore," at the start of a sentence | 130 | 17 |
+| "Moreover," at the start of a sentence | 118 | 16 |
+| "Additionally," at the start of a sentence | 64 | 28 |
+| "In addition," at the start of a sentence | 8 | 48 |
+| "this paper explores", "this report will examine" | 17 | 1.4 |
+
+The genres differ, so small ratios prove nothing. The last row leaves out "this
+essay", because half of the prompts ask for an essay. All 22 models use the
+full-verb form, at 71 to 956 hits. The connectors depend on the model: Llama 4
+Maverick has 982 hits for the four together and Mistral Small 3.2 has 922, while
+Claude Sonnet 4 and 4.5 have none.
+
 Treat all of this as a lean and never as proof.
 
 ## Vendor watermarks

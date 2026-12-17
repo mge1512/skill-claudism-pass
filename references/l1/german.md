@@ -29,7 +29,12 @@ Read `common.md` first. This file adds what is specific to German speakers.
   -> "migrating the configuration". German rewards nouns, English rewards verbs.
   This is the single largest readability gain in most German-written English.
 - Long subordinate chains. Split at the point where German would put the verb.
-- "How does it look like" (wie sieht es aus). See `common.md`.
+- The instrument first, with the past perfect: "With the new profiler, the team
+  had found the leak" (mit dem neuen Profiler hatte das Team das Leck gefunden)
+  -> "The team found the leak with the new profiler". English puts the actor
+  first and uses the simple past for a finished event.
+- "How does it look like" (wie sieht es aus), "it takes long" (es dauert lange)
+  and "in another way than" (auf andere Weise als). See `common.md`.
 - Comma before "that": German sets one before the relative clause, English does
   not. "I think, that this works" -> "I think that this works".
 - Capitalised nouns mid-sentence.

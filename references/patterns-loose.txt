@@ -34,6 +34,7 @@
 # trailing "here". Approximated without lookbehind, so "there is a X here" and
 # similar legitimate locatives turn up too. Judgment call.
 \bis (not )?(the|a|an) [a-z'-]+( [a-z'-]+){0,2} here[.,!?:;]
+('s|\bisn't) (not )?(the|a|an) [a-z'-]+( [a-z'-]+){0,2} here[.,!?:;]
 # Testimony verbs (review, 2026-10). A person, a project or a certificate
 # authority vouching is literal; a decoder, a checksum or a signature vouching
 # is the agency metaphor in banlist.md. Judgment call.
@@ -47,7 +48,7 @@
 # --- chatbot closers, soft grade. Humans write these too, so they are signal
 # only in bulk and never a conviction on their own (Lolly field notes).
 \bI hope this (helps|(email|message|note) finds you well)\b
-\blet me know if you('d like| have any| need| want)\b
+\blet me know if you('d like| would like| have any| need| want)\b
 \b[Ww]ould you like (me to|a|an|more|the)\b
 \bfeel free to (reach out|ask|adjust|modify|tweak)\b
 \b[Yy]ou('re| are) absolutely right\b
@@ -56,7 +57,7 @@
 
 # The trailing moral and preemptive defence, approximated. A legitimate causal
 # clause looks the same, so every hit is a judgment call.
-, because [a-z ]{1,30} is (not )?(a|an|the) [a-z]+\b
+, because [a-z ]{1,30}( is|'s| isn't) (not )?(a|an|the) [a-z]+\b
 , which (keeps|makes|forces|ensures|means|is what)\b
 , and that (matters|is the point|is why)\b
 \bI('m| am) not (saying|arguing|claiming)\b
@@ -121,7 +122,7 @@
 \bbased on (the )?available information\b
 (\bnot|n't) (widely|extensively) (documented|available|disclosed)\b
 \bshould be (treated|presented|read|understood|seen|viewed|taken) as [^.]{1,60}rather than\b
-\b(does|do|did) not (by itself|on its own|alone) (establish|prove|confirm|demonstrate|show)\b
+\b(does|do|did)( not|n't) (by itself|on its own|alone) (establish|prove|confirm|demonstrate|show)\b
 \bkeeps? (his|her|their) personal (details|life|information) private\b
 \b(media|news|tech|business|trade|industry) outlets\b
 \bleading experts?\b
@@ -138,6 +139,24 @@
 \b(has|have) been (updated|revised|rewritten|expanded|extended|reworked) to\b
 \b(this|the) (updated|revised) (version|section|guide|document|readme|page)\b
 \bthe new (section|paragraph|chapter|table|example)s? (below|above)\b
+# A document that reports how it was made, or that talks about itself (review,
+# 2026-12). Methods sections and audit reports describe their procedure by
+# design, and one statement of purpose at the start is normal.
+\b(web|online|internet|literature|database|keyword) search(es)? (did|do|does|didn't|found|finds|returned|returns|turned up|shows?|showed|yielded|yields|gave|revealed)\b
+\bbased on (my|our) (own )?(research|search|searches|web search|review|investigation)\b
+\b(all|every|each) (of the )?(claims?|facts?|figures?|numbers?|links?|sources?|quotes?|references?|citations?|statements?) (were|was|are|is|have been|has been) (verified|checked|fact-checked|double-checked|cross-checked|validated)\b
+\bthis (document|report|article|draft|text|guide|summary|paper) (was|has been) (verified|checked|reviewed|scanned|proofread|fact-checked|double-checked)\b
+\bthis (paper|report|document|article|guide|essay|memo|proposal|analysis) (therefore|thus|hence|(will )?(recommend|argue|propose|conclude|suggest|demonstrate|explore|examine|analy[sz]e|seek|aim)s?)\b
+
+# A count of the author's own items (review, 2026-12): "three key challenges".
+# 66 hits in 7.5 million words of model output, 4 in 5.1 million words of human
+# documentation (detection.md names both). "The three main steps" is ordinary.
+\b(two|three|four|five|six|seven|eight|nine|ten) (key|main|core|big|major|critical|fundamental|primary|central|essential|crucial) (challenges|takeaways|pillars|lessons|themes|reasons|factors|principles|priorities|risks|questions|points|insights|findings|areas|steps|benefits|aspects|elements|dimensions)\b
+
+# A comparison with a vague other side (review, 2026-12). 90 hits in the model
+# output, 2 in the human documentation. "is faster." has no pattern: the
+# sentence before often names the other side.
+\b(unlike|than|compared (to|with)) (traditional|conventional|legacy|typical) [a-z]+\b
 
 # --- Claude-era frames with ordinary uses (Graphite 2026, Pangram; Sun et al.
 # for "according to the text", a Claude 3.5 Sonnet habit)
@@ -156,7 +175,7 @@
 # is executed on exit" in a shell script, "SIGHUP is itself a signal")
 \b(the|migration) (catch|trap) is\b
 \bthe ragged edge\b
-\bwhat('s| it| this| that| the [a-z]+)? actually (happen(s|ed|ing)?|does|did|shows?|showed|means|works)\b
+\bwhat('s| is| are| it| this| that| the [a-z]+)? actually (happen(s|ed|ing)?|does|did|shows?|showed|means|works)\b
 \bnotice what (the|this|that|happens)\b
 \b(it|that|this)('s| is) structural\b
 \bstructurally[,.]

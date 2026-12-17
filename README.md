@@ -384,7 +384,7 @@ bash tests/run.sh              # exit 1 on any difference
 bash tests/run.sh --update     # re-record after an intended change
 ```
 
-The suite has 103 cases in ten classes:
+The suite has 107 cases in ten classes:
 
 - **Pattern validity.** Every expression in every list is compiled. A malformed
   regex matches nothing and reports a file clean. Both forms are checked, since
@@ -395,7 +395,9 @@ The suite has 103 cases in ten classes:
   runs the same cases against another implementation.
 - **The scanner**, via `tests/docs/*.md`, each case run twice: once with the
   installed grep and once with `SCAN_FORCE_POSIX=1`, because the portable path
-  is a separate implementation.
+  is a separate implementation. `tests/docs/contractions.md` has each negated or
+  contracted phrase in both spellings, since a pattern for "is not just" does
+  not match "isn't just".
 - **List integrity.** Each reference list must hold at least a floor number of
   entries. A fetch route that truncates a list yields fewer patterns, all of them
   valid, so the compile check passes and the scanner calls files clean.

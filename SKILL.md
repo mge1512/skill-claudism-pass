@@ -2,7 +2,7 @@
 name: claudism-pass
 description: 'Remove AI-writing tells ("Claudisms") from ENGLISH text and write in a register that suits fluent non-native readers. Use whenever an English deliverable is drafted, rewritten or reviewed: article, blog or LinkedIn post, mail, README, documentation, abstract, talk proposal, slide text, customer-facing copy. Apply before delivering longer English text, even unasked. Also on request: "Claudism pass", "AI tells". NOT for German, code, diffs, config, logs or short chat replies.'
 metadata:
-  version: "2026-12-15-01"
+  version: "2026-12-17-03"
 ---
 
 # Claudism pass
@@ -80,7 +80,7 @@ Identical in both variants, except the thousands separator. These cost more with
 Prevention beats repair. While writing, keep off the four constructions that produce most hits:
 
 1. **Crowned superlatives and false singularity.** "the one that ...", "the whole X", "the only X that ...", "where it helps most". If order genuinely matters, give the reason instead of the crown.
-2. **Negative parallelism.** "not just X, it's Y", "This isn't about X. It's about Y.", "No X. No Y. Just Z." Cited in every external reference on AI writing. Banned in all wordings.
+2. **Negative parallelism.** "not just X, it's Y", "doesn't just X, it Ys", "This isn't about X. It's about Y.", "No X. No Y. Just Z." Cited in every external reference on AI writing. Banned in all wordings.
 3. **Announcing instead of delivering.** "Here's where it gets interesting", "Let's break it down", "I'm going to make three points", "It's worth noting that". Deliver the point; the announcement adds nothing.
 4. **Value-claim filler.** "this matters", "worth considering", "the right way", "the useful thing here". Telling the reader what to value before they decided. Let the substance make the case.
 
@@ -127,7 +127,7 @@ A text search matches literal strings. The same move with a different noun or ve
 - "the whole [X]" and "the only [X] that [verb]" with any noun in the slot.
 - Negative parallelism and staccato negation in any wording, including the reversed "Y rather than X" and hedges such as "should be read as a summary rather than a verdict".
 - Section announcers and staged epiphany: any sentence that promises an insight instead of stating it.
-- Preemptive defense: any sentence answering an objection nobody raised ("That is not a turf claim", "rather than pretending otherwise"). Delete it and check whether anything was lost; usually the sentence before it already carried the argument.
+- Preemptive defense: any sentence answering an objection nobody raised ("That is not a turf claim", "rather than pretending otherwise"). Delete it and check whether anything was lost; usually the sentence before it already made the argument.
 - The trailing moral: a fact followed by a clause explaining why the reader should approve of it ("..., because a judgment call is not a gate", "..., which keeps the floor honest"). State the fact and stop.
 - Discovery-arc framing: "I didn't set out to ..., but", "what I didn't expect to find".
 - Invented observations: "most people I've talked to", "everyone I've worked with". If the conversation or the source material does not contain it, it did not happen and cannot go in.
@@ -138,25 +138,30 @@ A text search matches literal strings. The same move with a different noun or ve
 - A statement without a verb, written as a sentence: "Twelve files in /etc, all defaults." Give it a subject and a finite verb: "Twelve files in /etc still have their default content." Headings, table cells, captions and list items are exempt.
 - Triplets by reflex: three adjectives, phrases or examples where the content has two or four.
 - Headings: Title Case where the house style is sentence case, a first heading that repeats the title, a heading with only sub-headings under it, skipped levels, and "X and Y" headings such as "Challenges and Outlook".
-- Boldface on every mention of a term, a small table that a sentence would say better, and Markdown (`**`, `##`, `---`) pasted into a plain-text target such as a LinkedIn post or a text mail.
+- A slide title or summary line without a message. It counts the author's own items ("Three challenges", "Four green, two yellow"), or it stops at a fact on a slide that asks for a decision ("The next release is late"). Write the consequence and keep the fact: "The next release is late, so the fix needs a backport". A measured result is a message ("Two of three sites failed the test"). An appeal such as "We must act now" is not, because it fits any slide. In documentation, a topic title such as "Installation" is correct.
+- A small table that a sentence would say better, and figures strung together without a verb: "Version A 62%, version B 31%". Up to three figures fit into a sentence with a verb. From four on, a table is easier to read.
+- Boldface on every mention of a term, and Markdown (`**`, `##`, `---`) pasted into a plain-text target such as a LinkedIn post or a text mail.
 - "Little-known, yet important": the text admits that the subject is minor, then stresses its importance anyway.
 - A trailing participle clause that adds an evaluation or a consequence ("..., paving the way for ...") with a verb the scanner does not list.
 - Contrast definitions and importance flags in new wordings: "less a policy than a habit", "this is what decides it".
 - An echo of a prompt the reader never saw: "the text", "the passage", "the document you shared".
-- A "the" phrase or a pronoun with nothing to refer to: "the rule" when no rule has been named, "this" at the start of a section. Name the thing.
+- A "the" phrase or a pronoun with nothing to refer to: "the rule" when no rule has been named, "this" or "in this category" right after a heading. Name the thing.
 - The symmetric closer: a last line with a balanced, philosophical cadence that nobody uses in speech.
 - A sentence that could have come from anyone. Rewrite it with the specific fact, or cut it.
 - Every number, quote and reference in the draft has a source that someone checked.
 - A benefit claim without a measurement or a price ("saves hours every week", "faster without sacrificing quality"). Give the figure and its source, or drop the claim.
-- The same opening for several sentences in a row.
+- A comparison with nothing to compare to: "the new scheduler is faster", "a more secure design", "unlike traditional tools". Name the other side and the difference: "The new scheduler starts a job in 3 s, and the old one needs 9 s". Without another side, state the property: "The design has no open ports". A comparison is complete when the sentence before names the other side.
+- The same opening for several sentences in a row, or for several paragraphs or sections. This includes "Moreover", "Furthermore" and "Additionally" at the start of sentence after sentence: delete the word and check whether anything was lost.
 - A document that reports its own edit: "now supports", "has been updated to", "the new section below". A README or a manual is read long after the change, so describe the current state and put the history in the changelog.
+- A document that reports how it was made: "a web search returned no result", "all figures were checked twice". Give the result with its source, and a limit with its place and date: "the vendor documentation gives no figure (checked 2026-12-16)". Never turn "not found" into "does not exist".
+- A document that talks about itself: "this report therefore recommends", "the appendix follows the same logic", "as the table makes clear". One statement of purpose at the start is normal. After it, state the recommendation, the rule or the figure directly.
 - A term that neither the source material nor the field uses, coined for this draft: "update corridor", "verification spine". Use the established term, or define the new one at first use and keep it.
 
 Consult `references/banlist.md` for the full list with the reasoning behind each entry, and to check anything that looks borderline. The file is grouped into confirmed entries, structural and framing tics, register tics, spoken-word tells, imported vocabulary, and local additions caught in review.
 
 ### Step 3: report
 
-Append a short report under the delivered text. The report is editor metadata, so the banlist does not apply to it.
+Append a short report in the reply, under the delivered text. Never write it into the delivered file, where it would become part of the document. The report is editor metadata, so the banlist does not apply to it.
 
 ```
 ## Claudism pass
@@ -204,7 +209,7 @@ Several banned words are terms of art in IT. Leave them alone in their technical
 
 Writers carry habits from their first language into English. These are separate from the Claudism list, they are invisible to the writer, and they cost credibility with exactly the readers the text is written for.
 
-`references/l1/common.md` covers what nearly every European first language produces: "eventually" and "actual" as false friends, plural "informations", "since three years", "how does it look like", and "must not" used where "does not have to" was meant. Read it on every pass.
+`references/l1/common.md` covers what nearly every European first language produces: "eventually" and "actual" as false friends, plural "informations", "since three years", "it takes long", "how does it look like", and "must not" used where "does not have to" was meant. Read it on every pass.
 
 Then read the file for the writer's first language:
 

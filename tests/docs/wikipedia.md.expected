@@ -50,7 +50,7 @@
   line 53     Based on available information [\bbased on (the )?available information\b]
   line 53     not widely documented          [(\bnot|n't) (widely|extensively) (documented|available|disclosed)\b]
   line 53     should be treated as an estima [\bshould be (treated|presented|read|understood|seen|viewed|taken) as [^.]{1,60}rather than\b]
-  line 53     does not by itself prove       [\b(does|do|did) not (by itself|on its own|alone) (establish|prove|confirm|demonstrate|show)\b]
+  line 53     does not by itself prove       [\b(does|do|did)( not|n't) (by itself|on its own|alone) (establish|prove|confirm|demonstrate|show)\b]
   line 53     keeps her personal life privat [\bkeeps? (his|her|their) personal (details|life|information) private\b]
   line 58     Tech outlets                   [\b(media|news|tech|business|trade|industry) outlets\b]
   line 58     leading expert                 [\bleading experts?\b]

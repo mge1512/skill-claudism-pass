@@ -1,6 +1,7 @@
 === tests/docs/siblings.md
---- banlist hits, rewrite these: 15
+--- banlist hits, rewrite these: 16
   line 1      It is important to note        [\bit( i|')?s (important|critical|crucial|essential|vital) to (note|remember|consider|recognize|recognise)\b]
+  line 3      is not just a bug, it is       [\b(is|are|was|were|do|does|did)(n't| not) (just|merely|simply) [^.]{1,60}(,|;|:|\.| -| --) (it|they|we|you|he|she|this|that) [a-z']+\b]
   line 3      not just a bug, it is          [\bnot (just|merely|simply) .{1,40}(it(')?s|it is|they('re| are)|but)\b]
   line 5      is not about speed, it is abou [\b(is|are) ?n(o|')t about .{1,40} (it(')?s|it is|they('re| are)) about\b]
   line 7      diving into                    [\bdiv(e|es|ing) into\b]
@@ -39,6 +40,6 @@
   false friends, check against the L1 file: 1
   line 1      important                      [\bimportant\b]
 
-total phrase hits: 18
-gate hits (unambiguous, ratchetable): 15
+total phrase hits: 19
+gate hits (unambiguous, ratchetable): 16
 Now read the draft for the constructions grep cannot see (SKILL.md, step 2).

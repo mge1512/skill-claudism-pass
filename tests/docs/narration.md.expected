@@ -1,9 +1,12 @@
 === tests/docs/narration.md
 --- banlist hits, rewrite these: 0
---- needs judgment, check the carve-outs in SKILL.md: 3
+--- needs judgment, check the carve-outs in SKILL.md: 6
   line 1      now supports                   [\bnow (supports|includes|covers|handles|offers|provides|uses)\b]
   line 3      has been updated to            [\b(has|have) been (updated|revised|rewritten|expanded|extended|reworked) to\b]
   line 5      the new section below          [\bthe new (section|paragraph|chapter|table|example)s? (below|above)\b]
+  line 11     web search returned            [\b(web|online|internet|literature|database|keyword) search(es)? (did|do|does|didn't|found|finds|returned|returns|turned up|shows?|showed|yielded|yields|gave|revealed)\b]
+  line 13     All figures were checked       [\b(all|every|each) (of the )?(claims?|facts?|figures?|numbers?|links?|sources?|quotes?|references?|citations?|statements?) (were|was|are|is|have been|has been) (verified|checked|fact-checked|double-checked|cross-checked|validated)\b]
+  line 15     This report therefore          [\bthis (paper|report|document|article|guide|essay|memo|proposal|analysis) (therefore|thus|hence|(will )?(recommend|argue|propose|conclude|suggest|demonstrate|explore|examine|analy[sz]e|seek|aim)s?)\b]
 --- leaked scaffolding and chatbot boilerplate
   clean
 --- hidden characters
@@ -23,6 +26,6 @@
 --- second-language interference
   clean
 
-total phrase hits: 3
+total phrase hits: 6
 gate hits (unambiguous, ratchetable): 0
 Now read the draft for the constructions grep cannot see (SKILL.md, step 2).

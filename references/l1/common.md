@@ -31,6 +31,9 @@ members". "Informations", "softwares", "trainings", "feedbacks", "advices" and
   languages use the present tense where English needs the present perfect.
 - "until Friday" for a deadline -> "by Friday". "Until" means the activity
   continues up to that point; "by" means it is finished at that point.
+- "It takes long to build" -> "It takes a long time to build". On its own, "long"
+  belongs in questions and negations ("does it take long?", "it does not take
+  long"), and after "too", "so" or "as". "Long enough" is correct as well.
 
 ## Questions and word order
 
@@ -38,6 +41,13 @@ members". "Informations", "softwares", "trainings", "feedbacks", "advices" and
   Mixing the two is one of the most recognisable non-native constructions.
 - English word order is fixed: subject, verb, object. Fronting an adverbial does
   not invert the verb: "Yesterday we deployed", not "Yesterday deployed we".
+
+## Comparisons
+
+- "in another way than" -> "in a different way from" or "differently from".
+  "Another" means one more and takes no "than". German "anders als", Dutch
+  "anders dan", Czech "jinak než" and French "autrement que" suggest it.
+- "different than" -> "different from", which is correct in both variants.
 
 ## must not
 

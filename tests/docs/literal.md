@@ -10,3 +10,8 @@ two columns.
 
 The substrate of the chip is silicon. The directory pointed at by the link is
 empty.
+
+Neither of these is a contrast:
+
+You cannot just change the tag, the signature would break. The command does not
+just apply to directories.
